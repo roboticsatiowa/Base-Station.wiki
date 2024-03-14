@@ -19,7 +19,7 @@ Here is an example of what our rover repository looks like.
 In this case the root of the project is signified with a dot (this convention is commonly used to represent your current directory)
 and each of files are listed below. Notice how some of these files end with a /. This indicates the file is a directory (or a folder) and contains more files within.
 
-Many of these files directories be ignored. build/, install/, and log/ are all automatically generated when the project is built and should never be modified directly.
+Many of these directories be ignored. build/, install/, and log/ are all automatically generated when the project is built and should never be modified directly.
 
 bin/ (short for binaries) is a naming convention for a folder that contains binary executables although in practice it is used for other things such as scripts and commands. It contains various scripts that can be executed to automate otherwise tedious tasks in the development of the project.
 

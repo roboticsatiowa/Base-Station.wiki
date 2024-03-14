@@ -26,3 +26,5 @@ bin/ (short for binaries) is a naming convention for a folder that contains bina
 install.sh is a script which performs many tasks, but essentially prepares your system with the necessary tools and libraries to be able to run this project
 
 README.md and LICENSE are both simply text files which can be read in any text editor
+
+Finally, the most important of all is src/ (short for source or source code). This directory contains all of our ROS2 packages that perform the heavy lifting of our application. Each package performs various individual tasks during the rovers operation.
